@@ -1,5 +1,5 @@
 # Eric Harlow
-**Senior Android Engineer** · Kotlin, Coroutines, GraphQL, REST, SQLLite, KMP/Compose Multiplatform · Colorado
+**Senior Android Engineer** · Kotlin, Coroutines, GraphQL, REST, SQLite, KMP/Compose Multiplatform · Colorado
 
 10 years on the Hoopla Digital app · Open to on-site, hybrid or remote.
 
